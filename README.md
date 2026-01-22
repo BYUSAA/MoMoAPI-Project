@@ -1,5 +1,10 @@
 # MoMo SMS API Project
 
+# OWNERS
+James Deng 
+and
+Byusa M Martin De Poles
+
 ## Description
 REST API for MoMo SMS transactions. Includes XML parsing, CRUD API, authentication, and DSA comparison.
 
